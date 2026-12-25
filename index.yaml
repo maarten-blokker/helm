@@ -2,6 +2,22 @@ apiVersion: v1
 entries:
   bazarr:
   - apiVersion: v2
+    appVersion: 1.6.3
+    created: "2026-12-25T10:20:17.380558522Z"
+    dependencies:
+    - import-values:
+      - default
+      name: common
+      repository: https://common-chart.home-net.app
+      version: 1.1.0
+    description: Bazarr is a companion application to Sonarr and Radarr that manages
+      and downloads subtitles based on your requirements.
+    digest: 17c8a5acb56265ecc7d4dd05ef9d29e68aa05a18384cb17b0cd3fb3890208bcd
+    name: bazarr
+    urls:
+    - https://github.com/maarten-blokker/helm/releases/download/bazarr-3.1.1/bazarr-3.1.1.tgz
+    version: 3.1.1
+  - apiVersion: v2
     appVersion: 1.6.0
     created: "2026-08-03T09:19:28.576182319Z"
     dependencies:
@@ -130,6 +146,22 @@ entries:
     - https://github.com/maarten-blokker/helm/releases/download/bazarr-1.0.0/bazarr-1.0.0.tgz
     version: 1.0.0
   cleanuparr:
+  - apiVersion: v2
+    appVersion: 2.11.5
+    created: "2026-12-25T10:20:17.518278303Z"
+    dependencies:
+    - import-values:
+      - default
+      name: common
+      repository: https://common-chart.home-net.app
+      version: 1.1.0
+    description: Cleanuparr is a tool for automating the cleanup of unwanted or blocked
+      files in Sonarr, Radarr, and supported download clients like qBittorrent.
+    digest: 2883dea25326075ebbce4971cba96971b304a21a7455fa9d141fa420a23e9e22
+    name: cleanuparr
+    urls:
+    - https://github.com/maarten-blokker/helm/releases/download/cleanuparr-1.5.0/cleanuparr-1.5.0.tgz
+    version: 1.5.0
   - apiVersion: v2
     appVersion: 2.10.3
     created: "2026-08-03T09:18:24.640744053Z"
@@ -284,6 +316,21 @@ entries:
     - https://github.com/maarten-blokker/helm/releases/download/cronjob-0.1.0/cronjob-0.1.0.tgz
     version: 0.1.0
   deleterr:
+  - apiVersion: v2
+    appVersion: 0.3.8
+    created: "2026-12-25T10:20:17.648733728Z"
+    dependencies:
+    - import-values:
+      - default
+      name: common
+      repository: https://common-chart.home-net.app
+      version: 1.2.0
+    description: Intelligent media library cleanup for Plex
+    digest: a0c7acff734377717f6677f25349cc918d9e599fd6ac05ec251b546b6dec37c0
+    name: deleterr
+    urls:
+    - https://github.com/maarten-blokker/helm/releases/download/deleterr-1.2.0/deleterr-1.2.0.tgz
+    version: 1.2.0
   - apiVersion: v2
     appVersion: 0.2.23
     created: "2026-08-03T09:22:48.616885015Z"
@@ -604,6 +651,22 @@ entries:
     version: 1.0.0
   heimdall:
   - apiVersion: v2
+    appVersion: 2.8.8
+    created: "2026-12-25T10:20:17.77422813Z"
+    dependencies:
+    - import-values:
+      - default
+      name: common
+      repository: https://common-chart.home-net.app
+      version: 1.1.0
+    description: Heimdall is a way to organise all those links to your most used web
+      sites and web applications in a simple way.
+    digest: 9cb7f46c3d8a71d0960c748f61aacfa3a0512918a1c33430c14473da0b49c1d0
+    name: heimdall
+    urls:
+    - https://github.com/maarten-blokker/helm/releases/download/heimdall-1.2.0/heimdall-1.2.0.tgz
+    version: 1.2.0
+  - apiVersion: v2
     appVersion: 2.7.6
     created: "2025-10-23T20:04:15.231648475Z"
     dependencies:
@@ -846,6 +909,22 @@ entries:
     urls:
     - https://github.com/maarten-blokker/helm/releases/download/it-tools-3.4.1/it-tools-3.4.1.tgz
     version: 3.4.1
+  - apiVersion: v2
+    appVersion: 2024.10.22-7ca5933
+    created: "2026-12-25T10:20:17.946814271Z"
+    dependencies:
+    - import-values:
+      - default
+      name: common
+      repository: https://common-chart.home-net.app
+      version: 1.1.0
+    description: Collection of handy online tools for developers, with great UX as
+      a web app.
+    digest: 5fbcfce2aad98bfb852c8d97dfefee19abe5bc32b29af123d3d0c930e89efcd5
+    name: it-tools
+    urls:
+    - https://github.com/maarten-blokker/helm/releases/download/it-tools-2.2.0/it-tools-2.2.0.tgz
+    version: 2.2.0
   - apiVersion: v2
     appVersion: 2024.5.13-a0bc346
     created: "2025-10-23T20:30:27.458570001Z"
@@ -1189,6 +1268,18 @@ entries:
     version: 1.0.0
   kometa:
   - apiVersion: v2
+    appVersion: 2.5.5
+    created: "2026-12-25T10:20:18.096173473Z"
+    description: Kometa is a powerful tool designed to give you complete control over
+      your media libraries. With Kometa, you can take your customization to the next
+      level, with granular control over metadata, collections, overlays, and much
+      more.
+    digest: 395f60ddb859e48e5ee2fa04fd3b97d1df82cb903c6ebfb5b7c0a577eb04d4c0
+    name: kometa
+    urls:
+    - https://github.com/maarten-blokker/helm/releases/download/kometa-1.3.0/kometa-1.3.0.tgz
+    version: 1.3.0
+  - apiVersion: v2
     appVersion: 2.4.6
     created: "2026-08-03T09:19:01.450821866Z"
     description: Kometa is a powerful tool designed to give you complete control over
@@ -1273,6 +1364,22 @@ entries:
     - https://github.com/maarten-blokker/helm/releases/download/kometa-1.0.0/kometa-1.0.0.tgz
     version: 1.0.0
   maintainerr:
+  - apiVersion: v2
+    appVersion: 3.34.0
+    created: "2026-12-25T10:20:18.260323301Z"
+    dependencies:
+    - import-values:
+      - default
+      name: common
+      repository: https://common-chart.home-net.app
+      version: 1.1.0
+    description: Maintainerr is a one-stop-shop for handling outlying shows and movies
+      that take up precious space on your server.
+    digest: f6558e1b090d4f0baf9b8b6f834256293b1dc84a02f734f307aa52395970c762
+    name: maintainerr
+    urls:
+    - https://github.com/maarten-blokker/helm/releases/download/maintainerr-2.1.0/maintainerr-2.1.0.tgz
+    version: 2.1.0
   - apiVersion: v2
     appVersion: 3.7.0
     created: "2026-04-17T18:01:24.39819781Z"
@@ -1628,6 +1735,24 @@ entries:
     version: 1.0.0
   paperless-ngx:
   - apiVersion: v2
+    appVersion: "3.6"
+    created: "2026-12-25T10:20:18.404071808Z"
+    dependencies:
+    - import-values:
+      - default
+      name: common
+      repository: https://common-chart.home-net.app
+      version: 1.1.0
+    description: Paperless-ngx is a community-supported open-source document management
+      system that transforms your physical documents into a searchable online archive
+      so you can keep, well, less paper.
+    digest: bcb984101cf5f27b84cd00204ee4525771650b7dfd417f7f09272b39c3ade97d
+    name: paperless-ngx
+    type: application
+    urls:
+    - https://github.com/maarten-blokker/helm/releases/download/paperless-ngx-2.0.0/paperless-ngx-2.0.0.tgz
+    version: 2.0.0
+  - apiVersion: v2
     appVersion: "2.2"
     created: "2026-03-15T07:42:02.256046445Z"
     dependencies:
@@ -1845,6 +1970,21 @@ entries:
     version: 0.1.0
   photoprism:
   - apiVersion: v2
+    appVersion: "261223"
+    created: "2026-12-25T10:20:18.538340099Z"
+    dependencies:
+    - import-values:
+      - default
+      name: common
+      repository: https://common-chart.home-net.app
+      version: 1.0.1
+    description: PhotoPrism is an AI-Powered Photos App for the Decentralized Web.
+    digest: 50994adc71aa26dde8455bdf458e6b036236237e82450a512971bcc04866bba7
+    name: photoprism
+    urls:
+    - https://github.com/maarten-blokker/helm/releases/download/photoprism-3.0.0/photoprism-3.0.0.tgz
+    version: 3.0.0
+  - apiVersion: v2
     appVersion: "231128"
     created: "2025-05-20T18:45:12.891251725Z"
     dependencies:
@@ -1985,6 +2125,22 @@ entries:
     - https://github.com/maarten-blokker/helm/releases/download/profilarr-1.0.0/profilarr-1.0.0.tgz
     version: 1.0.0
   prowlarr:
+  - apiVersion: v2
+    appVersion: 3.2.1
+    created: "2026-12-25T10:20:18.703824646Z"
+    dependencies:
+    - import-values:
+      - default
+      name: common
+      repository: https://common-chart.home-net.app
+      version: 1.1.0
+    description: Prowlarr is a indexer manager/proxy built on the popular arr .net/reactjs
+      base stack to integrate with your various PVR apps.
+    digest: 39f035b59111c15697dfb7bd31c1060e93c4228bab3a60d81aa90a11e5f7379e
+    name: prowlarr
+    urls:
+    - https://github.com/maarten-blokker/helm/releases/download/prowlarr-4.0.0/prowlarr-4.0.0.tgz
+    version: 4.0.0
   - apiVersion: v2
     appVersion: 2.5.2
     created: "2026-08-03T09:19:01.680701643Z"
@@ -2306,6 +2462,22 @@ entries:
     - https://github.com/maarten-blokker/helm/releases/download/prowlarr-1.0.0/prowlarr-1.0.0.tgz
     version: 1.0.0
   radarr:
+  - apiVersion: v2
+    appVersion: 7.1.2
+    created: "2026-12-25T10:20:18.844584114Z"
+    dependencies:
+    - import-values:
+      - default
+      name: common
+      repository: https://common-chart.home-net.app
+      version: 1.1.0
+    description: A fork of Sonarr to work with movies à la Couchpotato
+    digest: c68bc75fb40f3f3e80904fa65210bf8cf639184cb0f5a52e80f15b189f5a8934
+    home: https://github.com/Radarr/Radarr
+    name: radarr
+    urls:
+    - https://github.com/maarten-blokker/helm/releases/download/radarr-3.0.0/radarr-3.0.0.tgz
+    version: 3.0.0
   - apiVersion: v2
     appVersion: 6.3.0
     created: "2026-08-03T09:19:01.926645427Z"
@@ -2673,6 +2845,21 @@ entries:
     version: 1.0.0
   sabnzbd:
   - apiVersion: v2
+    appVersion: 5.2.0
+    created: "2026-12-25T10:20:18.975076347Z"
+    dependencies:
+    - import-values:
+      - default
+      name: common
+      repository: https://common-chart.home-net.app
+      version: 1.1.0
+    description: The free and easy binary newsreader
+    digest: bfd3173709585b8abfcfe3e0f0cb3238c467a0947d0cf0c11565782dfed340b6
+    name: sabnzbd
+    urls:
+    - https://github.com/maarten-blokker/helm/releases/download/sabnzbd-3.1.0/sabnzbd-3.1.0.tgz
+    version: 3.1.0
+  - apiVersion: v2
     appVersion: 5.0.4
     created: "2026-08-03T09:24:32.259197709Z"
     dependencies:
@@ -2908,6 +3095,22 @@ entries:
     version: 0.1.0
   seerr:
   - apiVersion: v2
+    appVersion: v3.5.2
+    created: "2026-12-25T10:20:19.124203382Z"
+    dependencies:
+    - import-values:
+      - default
+      name: common
+      repository: https://common-chart.home-net.app
+      version: 1.2.0
+    description: Seerr is a free and open source software application for managing
+      requests for your media library.
+    digest: 6946b57127b8f84b073978f14da72df578e3c8d0087e63cc805555b65ca319d6
+    name: seerr
+    urls:
+    - https://github.com/maarten-blokker/helm/releases/download/seerr-1.3.0/seerr-1.3.0.tgz
+    version: 1.3.0
+  - apiVersion: v2
     appVersion: v3.4.1
     created: "2026-08-03T09:17:04.403419403Z"
     dependencies:
@@ -2956,6 +3159,23 @@ entries:
     - https://github.com/maarten-blokker/helm/releases/download/seerr-1.0.0/seerr-1.0.0.tgz
     version: 1.0.0
   sonarr:
+  - apiVersion: v2
+    appVersion: 4.0.20
+    created: "2026-12-25T10:20:19.270550718Z"
+    dependencies:
+    - import-values:
+      - default
+      name: common
+      repository: https://common-chart.home-net.app
+      version: 1.1.0
+    description: Sonarr is a PVR for usenet and bittorrent users.
+    digest: 710d2af05b3d27a0353064449d53bcbfa23320b15b0445668f1f46532be81bdc
+    home: https://github.com/Sonarr/Sonarr
+    name: sonarr
+    type: application
+    urls:
+    - https://github.com/maarten-blokker/helm/releases/download/sonarr-2.1.4/sonarr-2.1.4.tgz
+    version: 2.1.4
   - apiVersion: v2
     appVersion: 4.0.19
     created: "2026-08-03T09:20:56.622755041Z"
@@ -3347,6 +3567,23 @@ entries:
     version: 0.1.0
   tandoor-recipes:
   - apiVersion: v2
+    appVersion: 2.7.12
+    created: "2026-12-25T10:20:19.402186645Z"
+    dependencies:
+    - import-values:
+      - default
+      name: common
+      repository: https://common-chart.home-net.app
+      version: 1.0.1
+    description: The recipe manager that allows you to manage your ever growing collection
+      of digital recipes.
+    digest: 55cde53e81fe2f013a2f0ba09200a6ba30564c2a9617a823a016990c0fa7175c
+    name: tandoor-recipes
+    type: application
+    urls:
+    - https://github.com/maarten-blokker/helm/releases/download/tandoor-recipes-2.5.0/tandoor-recipes-2.5.0.tgz
+    version: 2.5.0
+  - apiVersion: v2
     appVersion: 2.6.9
     created: "2026-04-17T18:00:17.224957115Z"
     dependencies:
@@ -3654,6 +3891,22 @@ entries:
     version: 0.1.0
   tautulli:
   - apiVersion: v2
+    appVersion: 2.19.2
+    created: "2026-12-25T10:20:19.524304089Z"
+    dependencies:
+    - import-values:
+      - default
+      name: common
+      repository: https://common-chart.home-net.app
+      version: 1.1.0
+    description: Tautulli is a 3rd party application that you can run alongside your
+      Plex Media Server to monitor activity and track various statistics.
+    digest: bc25d0e75c1e91d399ae66772f7d49f03e0d323b248aea78504d7ff8682e095f
+    name: tautulli
+    urls:
+    - https://github.com/maarten-blokker/helm/releases/download/tautulli-2.5.0/tautulli-2.5.0.tgz
+    version: 2.5.0
+  - apiVersion: v2
     appVersion: 2.17.2
     created: "2026-08-03T09:24:32.459359678Z"
     dependencies:
@@ -3847,6 +4100,21 @@ entries:
     version: 1.0.0
   transmission:
   - apiVersion: v2
+    appVersion: 4.1.5
+    created: "2026-12-25T10:20:19.661352255Z"
+    dependencies:
+    - import-values:
+      - default
+      name: common
+      repository: https://common-chart.home-net.app
+      version: 1.1.0
+    description: Transmission, A fast, easy and free Bittorrent client
+    digest: 83fcd1b96e177dbd5996b5d19545286a3eee9a5c68364442211a76c3f1aabfdc
+    name: transmission
+    urls:
+    - https://github.com/maarten-blokker/helm/releases/download/transmission-3.2.1/transmission-3.2.1.tgz
+    version: 3.2.1
+  - apiVersion: v2
     appVersion: 4.1.1
     created: "2026-03-15T07:42:19.995600021Z"
     dependencies:
@@ -3938,6 +4206,21 @@ entries:
     version: 1.0.0
   vikunja:
   - apiVersion: v2
+    appVersion: 2.9.1
+    created: "2026-12-25T10:20:19.828620373Z"
+    dependencies:
+    - import-values:
+      - default
+      name: common
+      repository: https://common-chart.home-net.app
+      version: 1.0.1
+    description: The Todo-app to organize your life.
+    digest: f82388d78a09df0c1c5f127eb56d17630f2ef17163aa3d5321fe6590035c2fa5
+    name: vikunja
+    urls:
+    - https://github.com/maarten-blokker/helm/releases/download/vikunja-2.0.0/vikunja-2.0.0.tgz
+    version: 2.0.0
+  - apiVersion: v2
     appVersion: 0.23.0
     created: "2025-05-18T20:20:53.899939004Z"
     dependencies:
@@ -3998,6 +4281,21 @@ entries:
     - https://github.com/maarten-blokker/helm/releases/download/vikunja-1.0.0/vikunja-1.0.0.tgz
     version: 1.0.0
   wikijs:
+  - apiVersion: v2
+    appVersion: 2.5.317
+    created: "2026-12-25T10:20:19.951909688Z"
+    dependencies:
+    - import-values:
+      - default
+      name: common
+      repository: https://common-chart.home-net.app
+      version: 1.0.1
+    description: The most powerful and extensible open source Wiki software.
+    digest: 10314ddf3f6a46a555e2be28b801e593e7a137c5a3c3bcf50ccd28db68c8611e
+    name: wikijs
+    urls:
+    - https://github.com/maarten-blokker/helm/releases/download/wikijs-0.0.6/wikijs-0.0.6.tgz
+    version: 0.0.6
   - apiVersion: v2
     appVersion: 2.5.307
     created: "2025-05-18T19:22:35.327000855Z"
@@ -4073,4 +4371,4 @@ entries:
     urls:
     - https://github.com/maarten-blokker/helm/releases/download/wikijs-0.0.1/wikijs-0.0.1.tgz
     version: 0.0.1
-generated: "2026-08-03T09:24:32.460047165Z"
+generated: "2026-12-25T10:20:19.952422743Z"
