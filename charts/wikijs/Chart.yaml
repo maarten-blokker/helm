@@ -1,8 +1,8 @@
 apiVersion: v2
-appVersion: 2.5.308
+appVersion: 2.5.317
 description: The most powerful and extensible open source Wiki software.
 name: wikijs
-version: 0.0.5
+version: 0.0.6
 dependencies:
   - name: common
     version: 1.0.1

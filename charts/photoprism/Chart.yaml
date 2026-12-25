@@ -1,8 +1,8 @@
 apiVersion: v2
-appVersion: "231128"
+appVersion: "261223"
 description: PhotoPrism is an AI-Powered Photos App for the Decentralized Web.
 name: photoprism
-version: 2.0.0
+version: 3.0.0
 dependencies:
   - name: common
     version: 1.0.1
