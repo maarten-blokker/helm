@@ -1,6 +1,6 @@
 image:
   repository: linuxserver/wikijs
-  tag: 2.5.317
+  tag: 2.5.318
 
 ports:
   - name: http
