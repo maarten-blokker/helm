@@ -1,6 +1,6 @@
 image:
   repository: linuxserver/heimdall
-  tag: 2.8.8
+  tag: 2.8.9
 
 ports:
   - name: http
